@@ -1,0 +1,22 @@
+Fecha de compra: 14\11\2023
+ID Pedido: p1
+Codigo Vendedor: 1
+
+Combo 1:
+Cantidad: 1
+Descripcion: Un balde de papas fritas
+
+Combo 2:
+Cantidad: 2
+Descripcion: Nuggets x 6
+
+Cliente: LORENA
+
+Lugar de Consumo: 1
+Forma de Pago: 1
+
+Subtotal: 3300.00
+Monto total: 3800.00
+
+Entregado?: 1
+---------------------------

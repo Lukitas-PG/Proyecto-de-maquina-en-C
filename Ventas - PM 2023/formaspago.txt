@@ -1,0 +1,260 @@
+Fecha de compra: 14\11\2023
+ID Pedido: p2
+Codigo Vendedor: 1
+
+Combo 1:
+Cantidad: 1
+Descripcion: Un balde de papas fritas
+
+Combo 2:
+Cantidad: 2
+Descripcion: Nuggets x 6
+
+Cliente: pepe
+
+Lugar de Consumo: 1
+Forma de Pago: 2
+
+Subtotal: 3300.00
+Monto total: 3800.00
+
+Entregado?: 0
+---------------------------
+Fecha de compra: 11\11\2023
+ID Pedido: p54
+Codigo Vendedor: 2
+
+Combo 6:
+Cantidad: 2
+Descripcion: Un vaso de gaseosa de 350 ml o botella descartable
+
+Combo 7:
+Cantidad: 2
+Descripcion: Una cajita feliz con juguete y postre
+
+Cliente: JUANA
+
+Lugar de Consumo: 0
+Forma de Pago: 2
+
+Subtotal: 6290.00
+Monto total: 6790.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 10\11\2023
+ID Pedido: p52
+Codigo Vendedor: 1
+
+Combo 1:
+Cantidad: 1
+Descripcion: Un balde de papas fritas
+
+Cliente: MARIANA
+
+Lugar de Consumo: 1
+Forma de Pago: 2
+
+Subtotal: 1200.00
+Monto total: 1200.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 3\11\2023
+ID Pedido: p57
+Codigo Vendedor: 2
+
+Combo 4:
+Cantidad: 3
+Descripcion: Una hamburguesa doble con cheddar, papas fritas y un vaso de gaseosa. Tamanio XL
+
+Cliente: JUAN
+
+Lugar de Consumo: 1
+Forma de Pago: 1
+
+Subtotal: 8400.00
+Monto total: 8400.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 15\10\2023
+ID Pedido: p56
+Codigo Vendedor: 2
+
+Combo 1:
+Cantidad: 1
+Descripcion: Un balde de papas fritas
+
+Combo 2:
+Cantidad: 1
+Descripcion: Nuggets x 6
+
+Cliente: JORGE
+
+Lugar de Consumo: 1
+Forma de Pago: 1
+
+Subtotal: 2250.00
+Monto total: 2250.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 12\11\2023
+ID Pedido: p51
+Codigo Vendedor: 1
+
+Combo 3:
+Cantidad: 1
+Descripcion: Una hamburguesa simple con queso, papas fritas y un vaso de gaseosa. Tamanio pequenio
+
+Combo 5:
+Cantidad: 1
+Descripcion: Dos hamburguesas doble queso, lechuga, tomate, 2 papas fritas. Tamanio regular
+
+Combo 7:
+Cantidad: 1
+Descripcion: Una cajita feliz con juguete y postre
+
+Cliente: JUAN
+
+Lugar de Consumo: 1
+Forma de Pago: 1
+
+Subtotal: 7650.00
+Monto total: 7650.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 11\11\2023
+ID Pedido: p59
+Codigo Vendedor: 1
+
+Combo 9:
+Cantidad: 1
+Descripcion: Una hamburguesa veggi, papas fritas y vaso de gaseosa. Tamanio regular
+
+Combo 10:
+Cantidad: 2
+Descripcion: Una hamburguesa con cebolla y vaso de gaseosa. Tamanio regular
+
+Cliente: EUGENIA
+
+Lugar de Consumo: 1
+Forma de Pago: 4
+
+Subtotal: 7570.00
+Monto total: 7570.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 11\10\2023
+ID Pedido: p58
+Codigo Vendedor: 1
+
+Combo 7:
+Cantidad: 1
+Descripcion: Una cajita feliz con juguete y postre
+
+Combo 8:
+Cantidad: 1
+Descripcion: Una hamburguesa mounstruo, triple carne, cheddar, tocino y balde de papas. Una Gaseosa tamanio XL
+
+Combo 9:
+Cantidad: 1
+Descripcion: Una hamburguesa veggi, papas fritas y vaso de gaseosa. Tamanio regular
+
+Cliente: DANIEL
+
+Lugar de Consumo: 1
+Forma de Pago: 4
+
+Subtotal: 9550.00
+Monto total: 9550.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 10\10\2023
+ID Pedido: p55
+Codigo Vendedor: 2
+
+Combo 7:
+Cantidad: 2
+Descripcion: Una cajita feliz con juguete y postre
+
+Combo 8:
+Cantidad: 1
+Descripcion: Una hamburguesa mounstruo, triple carne, cheddar, tocino y balde de papas. Una Gaseosa tamanio XL
+
+Cliente: SUSANA
+
+Lugar de Consumo: 1
+Forma de Pago: 4
+
+Subtotal: 8075.00
+Monto total: 8075.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 14\11\2023
+ID Pedido: p2
+Codigo Vendedor: 1
+
+Combo 1:
+Cantidad: 1
+Descripcion: Un balde de papas fritas
+
+Combo 2:
+Cantidad: 2
+Descripcion: Nuggets x 6
+
+Cliente: pepe
+
+Lugar de Consumo: 1
+Forma de Pago: 2
+
+Subtotal: 3300.00
+Monto total: 3800.00
+
+Entregado?: 0
+---------------------------
+Fecha de compra: 11\11\2023
+ID Pedido: p54
+Codigo Vendedor: 2
+
+Combo 6:
+Cantidad: 2
+Descripcion: Un vaso de gaseosa de 350 ml o botella descartable
+
+Combo 7:
+Cantidad: 2
+Descripcion: Una cajita feliz con juguete y postre
+
+Cliente: JUANA
+
+Lugar de Consumo: 0
+Forma de Pago: 2
+
+Subtotal: 6290.00
+Monto total: 6790.00
+
+Entregado?: 1
+---------------------------
+Fecha de compra: 10\11\2023
+ID Pedido: p52
+Codigo Vendedor: 1
+
+Combo 1:
+Cantidad: 1
+Descripcion: Un balde de papas fritas
+
+Cliente: MARIANA
+
+Lugar de Consumo: 1
+Forma de Pago: 2
+
+Subtotal: 1200.00
+Monto total: 1200.00
+
+Entregado?: 1
+---------------------------

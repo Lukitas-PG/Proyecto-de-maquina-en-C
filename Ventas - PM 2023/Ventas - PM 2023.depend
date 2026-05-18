@@ -1,0 +1,81 @@
+# depslib dependency file v1.0
+1699370656 source:f:\programaci髇 i\ventas - pm 2023\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<malloc.h>
+	<time.h>
+	"pedido.h"
+	"combo.h"
+	"lista.h"
+
+1699370730 f:\programaci髇 i\ventas - pm 2023\pedido.h
+
+1699363108 f:\programaci髇 i\ventas - pm 2023\combo.h
+
+1699369132 f:\programaci髇 i\ventas - pm 2023\lista.h
+
+1699745620 source:e:\programaci贸n i\ventas - pm 2023\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<malloc.h>
+	<time.h>
+	"combo.h"
+	"pedido.h"
+	"lista.h"
+
+1699545944 e:\programaci贸n i\ventas - pm 2023\pedido.h
+
+1699530186 e:\programaci贸n i\ventas - pm 2023\combo.h
+
+1699558970 e:\programaci贸n i\ventas - pm 2023\lista.h
+
+1699977938 source:e:\programaci髇 i\ventas - pm 2023\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<malloc.h>
+	<time.h>
+	"combo.h"
+	"pedido.h"
+	"lista.h"
+
+1699494186 e:\programaci髇 i\ventas - pm 2023\combo.h
+
+1699973306 e:\programaci髇 i\ventas - pm 2023\pedido.h
+
+1699977554 e:\programaci髇 i\ventas - pm 2023\lista.h
+
+1699917067 source:d:\descargas\ventas - pm 2023\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<malloc.h>
+	<time.h>
+	"combo.h"
+	"pedido.h"
+	"lista.h"
+
+1699512186 d:\descargas\ventas - pm 2023\combo.h
+
+1699527944 d:\descargas\ventas - pm 2023\pedido.h
+
+1699540970 d:\descargas\ventas - pm 2023\lista.h
+
+1699959938 source:e:\archivos para salvar\ventas - pm 2023\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<malloc.h>
+	<time.h>
+	"combo.h"
+	"pedido.h"
+	"lista.h"
+
+1699476186 e:\archivos para salvar\ventas - pm 2023\combo.h
+
+1699955306 e:\archivos para salvar\ventas - pm 2023\pedido.h
+
+1699959554 e:\archivos para salvar\ventas - pm 2023\lista.h
+
